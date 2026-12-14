@@ -1,0 +1,2 @@
+﻿k,init,n_init,pca_components,standardized,inertia,silhouette,purity,ari,nmi
+2,k-means++,10,20,True,1638546.656216647,0.3443188861384424,0.7219626168224299,-0.03255752399300134,0.02473052652572722
