@@ -1,0 +1,11 @@
+tide_level_m,swell_period_s,wind_gust_kmh,foot_traffic_idx,hour_of_day,cloud_cover_pct,mood_class
+0.2,4.0,29.2,0.0,0,18,moderate
+0.26,4.05,32.4,0.0,1,35,moderate
+0.32,3.75,33.5,0.0,2,16,moderate
+0.38,3.3,34.6,0.0,3,23,moderate
+0.44,3.0,36.7,0.0,4,45,rough
+0.46,3.0,40.3,0.0,5,38,rough
+0.5,3.15,43.6,0.0,6,2,rough
+0.52,3.3,45.0,0.0,7,16,rough
+0.52,3.45,44.3,0.0,8,9,rough
+0.54,3.6,49.7,6.5,9,4,rough

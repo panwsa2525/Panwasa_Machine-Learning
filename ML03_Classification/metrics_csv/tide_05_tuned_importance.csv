@@ -1,0 +1,7 @@
+feature,importance
+wind_gust_kmh,1.0
+tide_level_m,0.0
+swell_period_s,0.0
+foot_traffic_idx,0.0
+hour_of_day,0.0
+cloud_cover_pct,0.0

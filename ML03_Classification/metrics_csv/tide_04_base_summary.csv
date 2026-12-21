@@ -1,0 +1,2 @@
+model,depth,n_leaves,train_accuracy,train_f1,test_accuracy,test_f1
+baseline,2,3,1.0,1.0,1.0,1.0

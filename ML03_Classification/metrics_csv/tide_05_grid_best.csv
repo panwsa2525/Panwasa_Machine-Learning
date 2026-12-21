@@ -1,0 +1,2 @@
+class_weight,criterion,max_depth,min_samples_leaf,min_samples_split,cv_f1_macro,depth,n_leaves
+,gini,4,1,2,0.9766,2,3
