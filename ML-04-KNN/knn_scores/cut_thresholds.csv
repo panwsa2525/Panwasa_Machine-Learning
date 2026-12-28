@@ -1,9 +1,0 @@
-experiment,boundary_idx,value
-fixed_3class,0,-inf
-fixed_3class,1,14.0
-fixed_3class,2,26.0
-fixed_3class,3,inf
-quantile_3class,0,-inf
-quantile_3class,1,7.163333333333333
-quantile_3class,2,13.659999999999998
-quantile_3class,3,inf
