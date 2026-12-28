@@ -1,0 +1,3 @@
+experiment,classes,selected_k,validation_macro_f1,test_accuracy,test_macro_f1,test_weighted_f1,rough_or_high_recall,baseline_accuracy,baseline_macro_f1
+fixed_3class,3,15,0.9297,0.8523,0.8509,0.8515,0.881,0.255,0.1355
+quantile_3class,3,3,0.9336,0.8523,0.4781,0.8235,1.0,0.7718,0.2904
